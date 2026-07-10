@@ -1,0 +1,37 @@
+{
+  "business": "Sunflower Montessori Preschool",
+  "vertical": "health",
+  "category": "Preschool / daycare",
+  "city": "Van Nuys CA",
+  "slug": "sunflower-montessori-preschool",
+  "art_direction": "Care blue daycare/clinic; clear family-friendly",
+  "theme_key": "care-blue",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#121820",
+    "paper": "#F5F7FA",
+    "accent": "#2563EB",
+    "secondary": "#10B981"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(818) 781-3662",
+    "address": "15520 Sherman Way, Van Nuys CA 91406",
+    "email": "info@sunflowermontessori.org"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
